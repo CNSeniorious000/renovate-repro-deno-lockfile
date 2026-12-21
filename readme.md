@@ -1,5 +1,7 @@
 # Renovate leaves a compatible npm dependency unchanged in deno.lock
 
+Upstream fix proposed in [renovatebot/renovate#49134](https://github.com/renovatebot/renovate/pull/49134).
+
 ## Reproduce
 
 Run Renovate with Deno installed against this repository using the default range strategy.
